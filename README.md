@@ -1,0 +1,2 @@
+# DeepLearningAndComputerVision
+bit深度学习与计算机视觉大作业，作业一，基于PlantDoc数据集的植物病害识别与分类任务
